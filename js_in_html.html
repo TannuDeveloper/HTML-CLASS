@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Testing of javascript</h2>
+    <h1 id ="MyHeading"> </h1>
+    <h1 id="MyHeading"> </h1>
+    <button onclick="callme()">Click Me</button>
+    <button onclick="callmeAgain()">Click</button>
+    <button onclick="alert('Hello i am here')">Click To get alert</button>
+    <button onclick="add(2,3)">Add</button>
+    <button onclick="setStyle()">Set Style</button>
+    <script>
+     function setStyle()
+{
+    document.getElementById("MyHeading").style.fontSize = "25px";
+    document.getElementById("MyHeading").style.color="Blue";
+    document.getElementById("MyHeading").style.backgroundColor="RED";   
+}
+function callme()
+{
+    document.getElementById("MyHeading").innerHTML="HELLO TANNU"
+    document.getAnimations("MyHeading").innerHTML="HELLO RIYA"
+}
+function callmeAgain()
+{
+    document.getElementById("MyHeading").innerHTML=""
+}
+function add(a,b)
+{
+    alert(a+b)
+}
+</script>
+</body>
+</html>
